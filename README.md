@@ -91,12 +91,14 @@ Turbo モード以外で利用する場合は、以下のホストへのアウ�
 
 ### MCP サーバー
 
-[`.agents/mcp_config.json`](.agents/mcp_config.json) に以下の公式リモート MCP サーバーを設定しています。
+[`.agents/mcp_config.json`](.agents/mcp_config.json) および [`.agents/plugins/`](.agents/plugins/) で以下の公式リモート MCP サーバーを管理しています。
 
-- **設定済みサーバー**:
-  - `notion`: `https://mcp.notion.com/mcp`
-  - `toggl`: `https://focus.toggl.com/mcp`
-- **初回認証**: Antigravity の MCP 設定画面または CLI の `/mcp` から OAuth 認証を行ってください。
+- **共通 MCP（[`.agents/mcp_config.json`](.agents/mcp_config.json)）**:
+  - `toggl`: `https://focus.toggl.com/mcp`（初回認証は Antigravity の MCP 設定画面または CLI の `/mcp` から OAuth 認証）
+- **Notion プラグイン（ワークスペースローカル・個別 ON/OFF 可能）**:
+  - `notion-club`（[`.agents/plugins/notion-club/`](.agents/plugins/notion-club/) / Plus プラン・OAuth）: `https://mcp.notion.com/mcp`
+  - `notion-personal`（[`.agents/plugins/notion-personal/`](.agents/plugins/notion-personal/) / Business プラン・Workspace MCP Token）: `https://mcp.notion.com/mcp`
+  - **読み込み・認証**: このワークスペースを開くだけで自動認識されます（グローバルへの `agy plugin install` は不要です）。`/plugin` または Antigravity の Customizations 画面から有効化・認証を行ってください（`notion-club` は OAuth サインイン、`notion-personal` は Notion Developer Portal で発行した `NOTION_PERSONAL_MCP_TOKEN` を設定）。
 - **ヘッドレス環境**: Remote Agents 等でブラウザ OAuth が使えない場合は、上記の `ntn` CLI（`NOTION_API_TOKEN`）など CLI ベースの連携を使用します。
 
 ## プロジェクトスキル

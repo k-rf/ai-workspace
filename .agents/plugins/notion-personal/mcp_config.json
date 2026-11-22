@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "mcp": {
+      "url": "https://mcp.notion.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${NOTION_PERSONAL_MCP_TOKEN}"
+      },
+      "variables": [
+        {
+          "name": "NOTION_PERSONAL_MCP_TOKEN",
+          "title": "Notion Personal Workspace MCP Token",
+          "description": "Notion Developer Portal で Personal ワークスペース（Business プラン）のオーナーが発行した MCP Token（New MCP token）。",
+          "link": "https://www.notion.so/profile/integrations"
+        }
+      ]
+    }
+  }
+}

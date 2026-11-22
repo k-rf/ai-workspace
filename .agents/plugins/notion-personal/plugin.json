@@ -1,0 +1,7 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "notion-personal",
+  "displayName": "Notion (Personal)",
+  "version": "1.0.0",
+  "description": "Notion Personal ワークスペース（Business プラン・Workspace MCP Token）向けリモート MCP と使い分けルール。"
+}
